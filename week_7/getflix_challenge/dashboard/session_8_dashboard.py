@@ -44,8 +44,8 @@ SHEET_URL = (
 NAME_COL = "Name"
 URL_COL  = "URL"
 
-CONFIG = {"user_id": 42, "genre": "Drama", "timeout": 4, "interval": 15}
-GLOBAL_TIMEOUT = 8  # seconds before /data abandons slow servers
+CONFIG = {"user_id": 42, "genre": "Drama", "timeout": 8, "interval": 15}
+GLOBAL_TIMEOUT = 20  # seconds before /data abandons slow servers
 
 _FALLBACK_MOVIES = [
     {"movie_id": 50,  "title": "Star Wars (1977)"},
