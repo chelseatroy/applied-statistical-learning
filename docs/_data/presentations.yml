@@ -1,0 +1,55 @@
+# Paper presentation assignments, shown on the Presentations page (docs/presentations.html).
+#
+# Chelsea: fill in each week's presenters once assignments are made. Due dates are 1:59 PM on that week's
+# session day; update them with the calendar (tools/build_calendar.py) each quarter.
+#
+# Students: to add your video, paste its link between the quotes after `video:` on
+# your own entry, then propose the change as a pull request. Change nothing else.
+
+- week: 4
+  due: Wednesday, April 15, 1:59 PM CT
+  bonus: 5
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""
+
+- week: 5
+  due: Wednesday, April 22, 1:59 PM CT
+  bonus: 4
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""
+
+- week: 6
+  due: Wednesday, April 29, 1:59 PM CT
+  bonus: 3
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""
+
+- week: 7
+  due: Wednesday, May 6, 1:59 PM CT
+  bonus: 2
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""
+
+- week: 8
+  due: Wednesday, May 13, 1:59 PM CT
+  bonus: 1
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""
+
+- week: 9
+  due: Wednesday, May 20, 1:59 PM CT
+  bonus: 0
+  presenters: []
+    # - name: Your Name
+    #   paper: Short title of the paper
+    #   video: ""

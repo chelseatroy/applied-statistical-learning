@@ -1,0 +1,43 @@
+---
+permalink: /
+---
+{% assign sessions = site.sessions | sort: 'number' %}
+<header class="page-head home">
+  <p class="eyebrow">{{ site.course_number }} · {{ site.term }}</p>
+  <h1>{{ site.title }}</h1>
+  <p class="lede">{{ site.meeting }}</p>
+</header>
+
+<div class="cards">
+  <a class="card" href="{{ '/syllabus/' | relative_url }}">
+    <strong>Syllabus</strong>
+    <span>Course policy, grading, the paper presentation, and the final project.</span>
+  </a>
+  <a class="card" href="{{ '/schedule/' | relative_url }}">
+    <strong>Schedule</strong>
+    <span>Every session's agenda and homework, and the due-date calendar.</span>
+  </a>
+  <a class="card" href="{{ '/presentations/' | relative_url }}">
+    <strong>Presentations</strong>
+    <span>Who presents which retracted paper, and when, with links to the videos.</span>
+  </a>
+</div>
+
+<section>
+  <h2>Sessions</h2>
+  <ol class="session-list">
+    {% for s in sessions %}
+    <li><a href="{{ s.url | relative_url }}">Session {{ s.number }}</a> <span>{{ s.topic }}</span></li>
+    {% endfor %}
+    <li><span class="no-link">Session 10</span> <span>Final Exam</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Interactive demos</h2>
+  <ul class="demo-list">
+    {% for s in sessions %}{% for demo in s.demos %}
+    <li><a href="{{ demo.url | relative_url }}">{{ demo.title }}</a> <span>Session {{ s.number }}: {{ demo.blurb }}</span></li>
+    {% endfor %}{% endfor %}
+  </ul>
+</section>

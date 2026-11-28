@@ -1,0 +1,27 @@
+title: Applied Data Analysis
+course_number: MPCS 53120
+term: Spring 2026
+meeting: Wednesdays, 2:00–5:00 PM CT, online
+baseurl: /applied-data-analysis
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  toc_levels: 2..5
+
+collections:
+  sessions:
+    output: true
+    permalink: /sessions/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: sessions
+    values:
+      layout: session
+  - scope:
+      path: ""
+    values:
+      layout: default

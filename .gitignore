@@ -4,3 +4,6 @@
 env/
 scratch_landsat_test*.ipynb
 instructor/
+
+# Course site: demo pages are copied here at build time (tools/copy_demos.py)
+docs/demos/
