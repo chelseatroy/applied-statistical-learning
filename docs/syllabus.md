@@ -205,7 +205,7 @@ If something comes up and you need some breathing room in a given week, you may 
 **Each homework is worth six points. The six points correspond with the following marks:**
 
 * 6: S+, which stands for “more than satisfactory.” Excellent work, exceeds my general expectations for this assignment, demonstrates particularly thorough insight or reflection. I’m *impressed*.   
-* 5: S, which stands for “satisfactory.”Meets my general expectations for this assignment.” You did it all, you did it well, and we’re happy with this effort. **Expect to get this most of the time if you do the homework as assigned.**  
+* 5: S, which stands for “satisfactory.” Meets my general expectations for this assignment. You did it all, you did it well, and we’re happy with this effort. **Expect to get this most of the time if you do the homework as assigned.**  
 * 4: S-, which stands for “somewhat less than satisfactory.” Might meet the *letter of the instructions* for the assignment, but fails to meet my expectations for quality of completion or reflection.  
 * 3: U, which stands for “unsatisfactory.” Does not meet the *instructions* for the assignment.   
 * 0-2: [Specifications grading](https://teaching.unl.edu/resources/alternative-grading/specification-grading/) doesn’t quite have an equivalent for this, but consider this the range you can expect for incomplete or missing assignments.[^2]
@@ -539,7 +539,7 @@ To best take advantage of the remote format while mitigating its drawbacks, I ha
   * Please feel free to ask questions about the material in the course slack channel, and if it is about code, please include the exact error message you’re seeing as well as the part of the code that you think produced it. This will not qualify as cheating.  
   * I am not banning the use of Generative AI tools in this class[^4]. I will specify, for each assignment, whether I am okay with you using them. When you use them, I expect you to speak to that use in the homework surveys.   
 
-**Your participation in this course confirms your agreement to the Applied Data Analysis Technology Policy you have just read.** 
+**Your participation in this course confirms your agreement to the Applied Statistical Learning Technology Policy you have just read.** 
 
 ### Instructor Agreements (what you can expect me to do):
 
