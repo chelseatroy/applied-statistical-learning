@@ -2,7 +2,7 @@ title: Applied Statistical Learning
 course_number: MPCS 53120
 term: Spring 2027
 meeting: Wednesdays, 2:00–5:00 PM CT, online
-baseurl: /applied-data-analysis
+baseurl: /applied-statistical-learning
 
 markdown: kramdown
 kramdown:
