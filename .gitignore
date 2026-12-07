@@ -10,3 +10,10 @@ docs/demos/
 
 # Course site: the book is generated here at build time (tools/build_book.py)
 docs/book/
+
+# Local site preview (tools/serve.sh): Jekyll, the book's Python packages, and the built site
+vendor/
+.bundle/
+.venv/
+_site/
+.jekyll-cache/
