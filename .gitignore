@@ -17,3 +17,6 @@ vendor/
 .venv/
 _site/
 .jekyll-cache/
+
+# Local progress notes, not for the repo
+PROGRESS.md
