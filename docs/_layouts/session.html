@@ -11,6 +11,19 @@ layout: default
   <p class="meta"><a href="#homework">Homework {{ page.number }}</a> ({{ page.homework_estimate }}) is due before {% if next_number == 10 %}the Final Exam (Session 10){% else %}Session {{ next_number }}{% endif %}.</p>
 </header>
 
+{% assign chapter = site.data.book.chapters | where: 'session', page.number | first %}
+{% if chapter %}
+{% comment %} Chapter folders are named like tools/build_book.py names them: 01-probability. {% endcomment %}
+{% assign chapter_num = chapter.session | prepend: '0' | slice: -2, 2 %}
+{% assign chapter_url = '/book/' | append: chapter_num | append: '-' | append: chapter.slug | append: '/' %}
+<section class="demos" aria-labelledby="book-heading">
+  <h2 id="book-heading">Before class</h2>
+  <ul>
+    <li><a href="{{ chapter_url | relative_url }}">Book: {{ chapter.title }}</a> <span>{{ chapter.blurb }}</span></li>
+  </ul>
+</section>
+{% endif %}
+
 {% if page.demos %}
 <section class="demos" aria-labelledby="demos-heading">
   <h2 id="demos-heading">Interactive demos</h2>
