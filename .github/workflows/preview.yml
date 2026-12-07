@@ -28,6 +28,8 @@ jobs:
           python-version: "3.12"
       # Same build as pages.yml, so the preview matches what main will publish.
       - run: python3 tools/copy_demos.py
+      # The book (docs/book/) is generated from the notebooks and docs/_data/book.yml.
+      - run: pip install -r tools/book-requirements.txt && python3 tools/build_book.py
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./docs

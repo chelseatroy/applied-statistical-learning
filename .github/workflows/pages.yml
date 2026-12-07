@@ -26,6 +26,8 @@ jobs:
           python-version: "3.12"
       # The walkthrough pages live in week_*/; copy them under docs/ so they're part of the site.
       - run: python3 tools/copy_demos.py
+      # The book (docs/book/) is generated from the notebooks and docs/_data/book.yml.
+      - run: pip install -r tools/book-requirements.txt && python3 tools/build_book.py
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with:

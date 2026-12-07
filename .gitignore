@@ -7,3 +7,6 @@ instructor/
 
 # Course site: demo pages are copied here at build time (tools/copy_demos.py)
 docs/demos/
+
+# Course site: the book is generated here at build time (tools/build_book.py)
+docs/book/
