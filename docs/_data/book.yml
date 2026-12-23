@@ -1,0 +1,41 @@
+# The course book lives in its own repo: https://github.com/chelseatroy/machine-learning-frame-by-frame
+# Each session page links to the chapter whose topic it shares (session: N).
+title: Machine Learning, Frame by Frame
+url: https://chelseatroy.github.io/machine-learning-frame-by-frame/
+chapters:
+- session: 1
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/01-probability/
+  title: Probability and Random Variables
+  blurb: Random variables, distributions, and the numbers that summarize them.
+- session: 2
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/02-data-and-markov-models/
+  title: Data Fluency, Statistical Errors, and Markov Models
+  blurb: NumPy, pandas and matplotlib, the statistical errors to watch for, and a first generative model.
+- session: 3
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/03-distributions-in-ml/
+  title: The Memoryless Property and Distributions in Machine Learning
+  blurb: How the shape of your data points to a model, and the first models you'll train.
+- session: 4
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/04-training-and-comparing-models/
+  title: Training Classical Models and Comparing Them
+  blurb: Cross-validation, regularization, diagnostics, and choosing between models honestly.
+- session: 5
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/05-making-choices/
+  title: Making Choices in an ML Project
+  blurb: A choose-your-own-adventure ML project, and the rest of Statistics Done Wrong.
+- session: 6
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/06-neural-networks/
+  title: How Neural Networks Learn
+  blurb: From one perceptron to networks that train themselves with backpropagation.
+- session: 7
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/07-ensembles-and-unsupervised/
+  title: Ensembles, Unsupervised Learning, and Time Series
+  blurb: Trees and the ensembles built from them, SVMs, clustering, recommenders and ARIMA.
+- session: 8
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/08-recommenders-in-practice/
+  title: Recommenders in Practice
+  blurb: The rest of the Getflix adventure, from a working recommender to watching it over time.
+- session: 9
+  url: https://chelseatroy.github.io/machine-learning-frame-by-frame/09-messy-data-and-content-based-recommenders/
+  title: Messy Data and Content-Based Recommenders
+  blurb: Recommending from what items are about, and what to do with data that doesn't behave.

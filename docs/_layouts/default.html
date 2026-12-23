@@ -11,6 +11,7 @@
   <div class="bar">
     <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav>
+      <a href="{{ site.data.book.url }}">Book</a>
       <a href="{{ '/schedule/' | relative_url }}"{% if page.url == '/schedule/' or page.collection == 'sessions' %} aria-current="page"{% endif %}>Schedule</a>
       <a href="{{ '/syllabus/' | relative_url }}"{% if page.url == '/syllabus/' %} aria-current="page"{% endif %}>Syllabus</a>
     </nav>

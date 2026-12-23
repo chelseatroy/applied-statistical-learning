@@ -11,6 +11,16 @@ layout: default
   <p class="meta"><a href="#homework">Homework {{ page.number }}</a> ({{ page.homework_estimate }}) is due before {% if next_number == 10 %}the Final Exam (Session 10){% else %}Session {{ next_number }}{% endif %}.</p>
 </header>
 
+{% assign chapter = site.data.book.chapters | where: 'session', page.number | first %}
+{% if chapter %}
+<section class="demos" aria-labelledby="book-heading">
+  <h2 id="book-heading">In the book</h2>
+  <ul>
+    <li><a href="{{ chapter.url }}">{{ site.data.book.title }}, Chapter {{ chapter.session }}: {{ chapter.title }}</a> <span>{{ chapter.blurb }}</span></li>
+  </ul>
+</section>
+{% endif %}
+
 {% if page.demos %}
 <section class="demos" aria-labelledby="demos-heading">
   <h2 id="demos-heading">Interactive demos</h2>
